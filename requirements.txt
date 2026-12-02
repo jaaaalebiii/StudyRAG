@@ -1,4 +1,4 @@
-
+-c constraints-security.txt
 google-genai==2.28.0
 chromadb==1.5.9
 pymupdf==1.28.2

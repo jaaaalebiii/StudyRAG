@@ -16,6 +16,7 @@ python --version
 node --version
 npm.cmd --version
 python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade "pip>=26.2" "setuptools>=84.1.0"
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 notepad .env
@@ -53,6 +54,8 @@ npm.cmd run build
 ```
 
 Offline discovery runs the eight modules under `tests/`. Historical scripts and live tests are local under `experiments/legacy/` in development checkouts. See the evaluation guide before running anything that can call Gemini. The health endpoint reports service status without testing Gemini.
+
+See [dependency security](docs/dependency-security.md) for the optional experiments install, audit commands and open Chroma advisories.
 
 ## Repository layout
 
