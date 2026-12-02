@@ -1,0 +1,88 @@
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Python
+# ==========================================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Vector database and document storage
+# ==========================================
+chroma_db/
+uploaded_documents/
+
+# ==========================================
+# SQLite databases
+# ==========================================
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# ==========================================
+# Private and copyrighted documents
+# ==========================================
+*.[pP][dD][fF]
+
+# ==========================================
+# Raw evaluation results
+# ==========================================
+*_results*.json
+*.tmp
+
+# ==========================================
+# Frontend
+# ==========================================
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.tsbuildinfo
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# IDE and operating system
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local benchmark fixtures and pre-publication screenshots
+/evaluation_dataset.json
+/expanded_evaluation_dataset.json
+/final_evaluation_dataset.json
+/docs/welcome.png
+/docs/source-viewer.png
+/docs/conversation.png
+/docs/grounded-answer.png
+
+# Local historical code, live tests and corpus-specific fixture builders
+/experiments/
